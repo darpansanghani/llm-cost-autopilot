@@ -1,5 +1,10 @@
 # ⚡ LLM Cost Autopilot
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.111+-green.svg)
+![Status](https://img.shields.io/badge/status-active-success.svg)
+
 > Intelligent routing middleware that sends each prompt to the **cheapest model capable of answering it well** — then validates quality asynchronously and retrains itself on failures.
 
 This project was developed because many teams send every single LLM request to GPT-4o or Claude Sonnet — regardless of whether the task actually needs that level of capability. A simple factual question does not require the same budget as a complex architecture design task. LLM Cost Autopilot provides an automated solution to this problem.
@@ -92,7 +97,7 @@ No Docker. No Kubernetes. Runs natively in a Python venv.
 ### 1 — Clone and create venv
 
 ```bash
-git clone https://github.com/your-username/llm-cost-autopilot
+git clone https://github.com/darpansanghani/llm-cost-autopilot.git
 cd llm-cost-autopilot
 
 python -m venv .venv
