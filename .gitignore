@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.db
+*.log
+.venv/
+dist/
+*.egg-info/
+classifier/artifacts/*.pkl

@@ -1,0 +1,20 @@
+# Map complexity tiers to model keys defined in core/models.py
+# Edit this file to swap models without touching code.
+
+tier_1:
+  primary: "llama3-local"      # cheapest — handles simple tasks
+  fallback: "claude-haiku"     # if Ollama is down
+
+tier_2:
+  primary: "gpt-4o-mini"
+  fallback: "claude-haiku"
+
+tier_3:
+  primary: "claude-sonnet"
+  fallback: "gpt-4o"
+
+# Quality thresholds (0.0 to 1.0)
+quality_thresholds:
+  tier_1: 0.75
+  tier_2: 0.82
+  tier_3: 0.90
